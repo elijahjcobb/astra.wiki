@@ -1,1 +1,1 @@
-footer
+Created by [Elijah Cobb](ejcobb@mtu.edu) at the [Planetary Surface Technology Development Lab](pstdl.com) located at [Michigan Technological University](mtu.edu)
