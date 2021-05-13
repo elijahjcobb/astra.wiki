@@ -63,7 +63,7 @@ You can read more about hooks in each hook's documentation:
 
 ### Controllers
 
-Controllers work to manage something about your react application. There is an [PUIAppController](PUIAppController) which you will never need to directly use, but it helps provide the state context. A more helpful controller is a [PUIKeyboardController](PUIKeyboardController), this provides event listeners to listen to keyboard shortcuts and keypresses.
+Controllers work to manage something about your react application. There is an [PUIAppController](PUIAppController) which you will never need to directly use, but it helps provide the state context. A more helpful controller is a [PUIKeyboardController](PUIKeyboardController), this provides event listeners to listen to keyboard shortcuts and key-presses.
 
 You can read more about controllers in each controller's documentation:
 
