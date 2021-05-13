@@ -2,7 +2,7 @@
 
 Classes
 
-* [PUIGage]()
+* [](PUIGage)
 * PUIImmutableBinaryStatus
 * PUIImmutableNumericStatus
 * PUILog
