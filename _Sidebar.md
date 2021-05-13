@@ -1,37 +1,23 @@
 [Setup](Setup)
 
-Components
-
-* Status
-	* Imutable
-		* PUIGage
-		* PUIImmutableBinaryStatus
-		* PUIImmutableNumericStatus
-		* PUILog
-	* Mutable
-		* PUIMutableBinaryStatus
-		* PUIMutableNumericStatus
-		* PUIPicker
-		* PUISegmentedPicker
+* PUIGage
+* PUIImmutableBinaryStatus
+* PUIImmutableNumericStatus
+* PUILog
+* PUIMutableBinaryStatus
+* PUIMutableNumericStatus
+* PUIPicker
+* PUISegmentedPicker
 * Views
-	* PUIAlert
-	* PUIToast
-	* PUICard
-
-Controllers
-
+* PUIAlert
+* PUIToast
+* PUICard
 * PUIAppController
 * PUIKeyboardController
-
-Hooks
-
 * PUIHookAlert
 * PUIHookLog
 * PUIHookState
 * PUIHookToast
-
-Misc
-
 * PUIApp
 * PUIColor
 * PUIContext
