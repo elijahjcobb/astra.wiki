@@ -1,5 +1,3 @@
-# PUIHookState
-
 This set of hooks provide helpful hooks for dealing with state management.
 
 ## usePUIState

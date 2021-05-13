@@ -1,5 +1,3 @@
-# PUIColor
-
 A PUIColor is an enum of colors following the OneDark theme of colors.
 
 ## Colors

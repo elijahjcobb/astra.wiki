@@ -1,5 +1,3 @@
-# PUIPicker
-
 This component allows the user to select from a predefined set of options. Provide an array options and this component will manage a state variable corresponding to the index of the selected option.
 
 See [PUISegmentedPicker](PUISegmentedPicker) for a similar component.

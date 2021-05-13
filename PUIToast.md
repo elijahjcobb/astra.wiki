@@ -1,5 +1,3 @@
-# PUIToast
-
 A toast is a small pop-up that displays information to the user. Supply a message and type using the `PUIHookToast` hook. If you supply a duration the toast will leave the screen after the specified amount of seconds. If you don't supply a duration, the toast will stay on the screen for 6 seconds.
 
 ```tsx

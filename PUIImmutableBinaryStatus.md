@@ -1,5 +1,3 @@
-# PUIImmutableBinaryStatus
-
 This component is an immutable status component that displays a small binary status. It shows `PUIColor.green` for `true` and `PUIColor.red` when `false`.
 
 ```tsx

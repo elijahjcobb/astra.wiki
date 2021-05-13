@@ -1,5 +1,3 @@
-# PUIAlert
-
 A `PUIAlert` is a modal that can be displayed to the user with actions associated with it. You present an alert using the `usePUIAlert` hook and pass it an object that follows the  `PUIAlertConfig` interface. Once you call the function returned by `userPUIAlert` an alert will be displayed to the user and added to the global state.
 
 > Note: Only one alert can be presented at a time. Using the hook while another PUIAlert is displaying will result in the current alert being dismissed and the new one being presented.

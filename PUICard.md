@@ -1,5 +1,3 @@
-# PUICard
-
 A PUICard is a component that created a styled `div` around its children. It takes a few optional props like `className`, `onClick`, etc. Almost all components use a PUICard internally for styling. If you want to make custom UI elements that look like the others, just wrap them in a PUICard.
 
 ```tsx

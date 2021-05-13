@@ -1,5 +1,3 @@
-# PUIGage
-
 A PUIGage is a immutable status component that displays a numerical value in the form of a gage. You can supply a value, range, color, label, unit, and precision and a pretty gage will be displayed. On click, the value in the gage will be added to the user's clipboard.
 
 ## Example

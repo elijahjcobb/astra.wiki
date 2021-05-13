@@ -1,5 +1,3 @@
-# PUIMutableBinaryStatus
-
 This component allows the user to change a boolean state variable.
 
 ```tsx
