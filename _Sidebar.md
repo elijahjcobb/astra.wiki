@@ -1,7 +1,3 @@
-[Setup](Setup)
-
-Classes
-
 * [PUIGage](PUIGage)
 * [PUIImmutableBinaryStatus](PUIImmutableBinaryStatus)
 * [PUIImmutableNumericStatus](PUIImmutableNumericStatus)
