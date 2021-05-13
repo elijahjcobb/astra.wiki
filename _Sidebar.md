@@ -1,3 +1,5 @@
+[Setup](setup.md)
+
 Components
 
 * Status
