@@ -111,4 +111,4 @@ function TestBed(): ReactElement {
 }
 ```
 
-![log](/Users/ejcobb/Projects/pstdl-ui.wiki/Home.assets/log.png)
+![log](log.png)
