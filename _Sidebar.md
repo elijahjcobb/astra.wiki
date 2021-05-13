@@ -1,6 +1,8 @@
 [Setup](Setup)
 
-* PUIGage
+Classes
+
+* [PUIGage]()
 * PUIImmutableBinaryStatus
 * PUIImmutableNumericStatus
 * PUILog
