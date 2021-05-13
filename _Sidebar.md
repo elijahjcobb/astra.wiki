@@ -1,4 +1,4 @@
-[Setup](setup.md)
+[Setup](setup)
 
 Components
 
