@@ -1,1 +1,1 @@
-Created by [Elijah Cobb](ejcobb@mtu.edu) at the [Planetary Surface Technology Development Lab](pstdl.com) located at [Michigan Technological University](mtu.edu)
+Created by [Elijah Cobb](mailto:ejcobb@mtu.edu) at the [Planetary Surface Technology Development Lab](https://pstdl.com) located at [Michigan Technological University](https://mtu.edu)
