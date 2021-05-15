@@ -3,14 +3,15 @@ As most PUI applications are used with electron. It is nice having a custom top 
 ```tsx
 <PUITopBar
 	icon={"./path/to/my/icon"}
-    title={"PUI Application Title"}
+	title={"PUI Application Title"}
 	onMinimize={() => {
 		// minimize the app
-    }}
+	}}
 	onClose={() => {
-        // close the app
+		// close the app
 	}}
 />
 ```
 
 ![image-20210515141530839](image-20210515141530839.png)
+
