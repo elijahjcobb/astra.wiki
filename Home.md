@@ -39,6 +39,7 @@ You can read more about components in each component's documentation:
 * [PUIAlert](PUIAlert)
 * [PUIToast](PUIToast)
 * [PUICard](PUICard)
+* [PUITopBar](PUITopBar)
 
 ### Hooks
 

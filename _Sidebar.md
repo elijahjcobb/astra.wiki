@@ -11,6 +11,7 @@
 * [PUIAlert](PUIAlert)
 * [PUIToast](PUIToast)
 * [PUICard](PUICard)
+* [PUITopBar](PUITopBar)
 * [PUIAppController](PUIAppController)
 * [PUIKeyboardController](PUIKeyboardController)
 * [PUIGamepadController](PUIGamepadController)
