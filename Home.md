@@ -69,6 +69,7 @@ You can read more about controllers in each controller's documentation:
 
 * [PUIAppController](PUIAppController)
 * [PUIKeyboardController](PUIKeyboardController)
+* [PUIGamepadController](PUIGamepadController)
 
 ### Example
 
