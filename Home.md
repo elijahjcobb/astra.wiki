@@ -63,7 +63,17 @@ You can read more about hooks in each hook's documentation:
 
 ### Controllers
 
-Controllers work to manage something about your react application. There is an [PUIAppController](PUIAppController) which you will never need to directly use, but it helps provide the state context. A more helpful controller is a [PUIKeyboardController](PUIKeyboardController), this provides event listeners to listen to keyboard shortcuts and key-presses.
+Controllers work to manage something about your react application. There is an [PUIAppController](PUIAppController) which you will never need to directly use, but it helps provide the state context. A more helpful controller is a [PUIKeyboardController](PUIKeyboardController), this provides event listeners to listen to keyboard shortcuts and key-presses. The [PUIGamepadController](PUIGamepadController) allows you to quickly attach a gamepad to control your application.
+
+```typescript
+import {PUIGamepadController} from "@pstdl/ui;
+
+const gamepadController = new PUIGamepadController();
+
+gamepadController.on("leftJoystickMove", (x, y) => {
+	console.log(`Left joystick moved to: (${x}, ${y}).`)
+});
+```
 
 You can read more about controllers in each controller's documentation:
 
