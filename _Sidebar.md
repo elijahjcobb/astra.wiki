@@ -13,6 +13,7 @@
 * [PUICard](PUICard)
 * [PUIAppController](PUIAppController)
 * [PUIKeyboardController](PUIKeyboardController)
+* [PUIGamepadController](PUIGamepadController)
 * [PUIHookAlert](PUIHookAlert)
 * [PUIHookLog](PUIHookLog)
 * [PUIHookState](PUIHookState)
@@ -20,3 +21,4 @@
 * [PUIApp](PUIApp)
 * [PUIColor](PUIColor)
 * [PUIContext](PUIContext)
+
